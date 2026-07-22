@@ -1,0 +1,9 @@
+{
+  "id": "demo-7x7",
+  "width": 7,
+  "height": 7,
+  "slots": [
+    { "id": "s1", "clueCell": { "row": 1, "column": 0 }, "startCell": { "row": 1, "column": 1 }, "direction": "right", "length": 5 },
+    { "id": "s2", "clueCell": { "row": 0, "column": 3 }, "startCell": { "row": 1, "column": 3 }, "direction": "down", "length": 5 }
+  ]
+}
